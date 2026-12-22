@@ -253,6 +253,14 @@
             color: #F8F7F4 !important;
         }
 
+        header .brand-title-role {
+            font-family: Inter, system-ui, sans-serif;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            font-style: italic;
+        }
+
         nav a {
             text-decoration: none
         }
@@ -2124,6 +2132,19 @@
                 padding-top: 16px;
             }
         }
+
+        @media (max-width: 639px) {
+            header .brand-title {
+                white-space: nowrap;
+                font-size: 0.95rem;
+            }
+
+            header .brand-title-role {
+                display: inline;
+                font-size: 0.67rem;
+                letter-spacing: 0.02em;
+            }
+        }
     </style>
     <!-- Google Tag Manager -->
     <script>
@@ -2150,7 +2171,8 @@
         <div class="max-w-4xl mx-auto px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-4">
             <!-- Nome/Marca no Topo -->
             <a href="#" class="brand-title font-serif text-lg font-semibold text-[#F8F7F4] text-center sm:text-left">
-                Dr. Humberto Costa
+                Dr. Humberto Costa <span class="brand-title-divider">|</span> <span
+                    class="brand-title-role">Psicanalista Clínico</span>
             </a>
 
             <!-- Menu Superior com Rolagem Horizontal no Mobile -->
