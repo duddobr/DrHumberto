@@ -2224,6 +2224,51 @@
             color: #F7F2E9;
         }
 
+        #contato .btns > a.pill {
+            position: relative;
+            overflow: hidden;
+            isolation: isolate;
+            animation: terracotta-pulse 3.2s ease-in-out infinite;
+        }
+
+        #contato .btns > a.pill::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(110deg, transparent 28%, rgba(247, 242, 233, .28) 48%, transparent 68%);
+            transform: translateX(-120%);
+            animation: terracotta-shine 4.8s ease-in-out infinite;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        #contato .btns > a.pill > * {
+            position: relative;
+            z-index: 1;
+        }
+
+        #contato .btns > a.pill:hover {
+            animation-play-state: paused;
+        }
+
+        @keyframes terracotta-pulse {
+            0%, 100% {
+                box-shadow: 0 0 0 0 rgba(198, 90, 62, 0);
+            }
+            50% {
+                box-shadow: 0 0 0 7px rgba(198, 90, 62, .24);
+            }
+        }
+
+        @keyframes terracotta-shine {
+            0%, 58% {
+                transform: translateX(-120%);
+            }
+            82%, 100% {
+                transform: translateX(120%);
+            }
+        }
+
         .hero-content > a.pill {
             transition: border-color .25s, background .25s, transform .25s, box-shadow .25s;
             position: relative;
