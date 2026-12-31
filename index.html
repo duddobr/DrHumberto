@@ -1417,6 +1417,32 @@
             color: var(--ac)
         }
 
+        .footer-text-mobile {
+            display: none;
+        }
+
+        .footer-mobile-brand {
+            display: none;
+        }
+
+        @media (max-width: 767px) {
+            .footer-text-desktop {
+                display: none;
+            }
+
+            .footer-text-mobile {
+                display: none;
+            }
+
+            .footer-mobile-brand {
+                display: inline;
+            }
+
+            .footer-desktop-text {
+                display: none;
+            }
+        }
+
         @media(max-width:760px) {
             .photo {
                 max-width: 220px;
@@ -2750,13 +2776,14 @@
                         </svg></span></a>
             </div>
         </section>
-
-        <footer>
-            <strong>Dr. Humberto Costa</strong> | Psicanalista | Um espaço seguro para a sua saúde emocional
-            <div style="font-size: 0.8em; margin-top: 8px; opacity: 0.75;">© 2026 Dr. Humberto Costa. Todos os direitos
-                reservados.</div>
-        </footer>
     </div>
+    <footer>
+        <span class="footer-desktop-text"><strong>Dr. Humberto Costa</strong> | Psicanalista |
+            <span class="footer-text-desktop">Enfrente a vida sem viver se cobrando.</span></span>
+        <span class="footer-mobile-brand"><strong>Dr. Humberto Costa</strong> | Psicanalista Clínico</span>
+        <div style="font-size: 0.8em; margin-top: 8px; opacity: 0.75;">© 2026 Dr. Humberto Costa. Todos os direitos
+            reservados.</div>
+    </footer>
     <a class="wa-float"
         href="https://wa.me/5541920048552?text=Ol%C3%A1%2C%20Dr.%20Humberto!%20Gostaria%20de%20saber%20mais%20sobre%20o%20atendimento."
         target="_blank" rel="noopener noreferrer" aria-label="Fale com o Dr. Humberto Costa no WhatsApp"
