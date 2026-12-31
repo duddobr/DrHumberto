@@ -404,7 +404,7 @@
                 width: 8rem;
                 height: 8rem;
                 border-radius: 50%;
-                border: 4px solid #ffffff;
+                border: 4px solid #C49A3F;
                 box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
                 object-fit: cover;
             }
@@ -495,7 +495,7 @@
                 height: 100%;
                 border-radius: 50%;
                 object-fit: cover;
-                border: 4px solid #A66E0C;
+                border: 4px solid #C49A3F;
                 /* Borda fina dourada interna */
                 transition: transform 0.4s ease;
             }
@@ -2206,9 +2206,25 @@
         #contato .btns > a.pill,
         .hero-content > a.pill:hover,
         #contato .btns > a.pill:hover {
-            background: #123F35;
-            border-color: #123F35;
-            color: #fff;
+            background: #C65A3E;
+            border-color: #C65A3E;
+            color: #F7F2E9;
+        }
+
+        .hero-content > a.pill {
+            transition: border-color .25s, background .25s, transform .25s, box-shadow .25s;
+        }
+
+        .hero-content > a.pill:hover {
+            transform: translateY(-3px) !important;
+        }
+
+        .hero-content > a.pill:hover .ic {
+            transform: translateX(4px);
+        }
+
+        .hero .tag {
+            color: #C49A3F !important;
         }
     </style>
     <!-- Google Tag Manager -->
@@ -2269,7 +2285,7 @@
         <div class="hero">
             <!-- Conteúdo de texto -->
             <div class="hero-content text-center sm:text-left flex flex-col items-center sm:items-start">
-                <span class="tag text-sm font-semibold tracking-widest text-[#9A031E] uppercase mb-2">PSICANÁLISE
+                <span class="tag text-sm font-semibold tracking-widest text-[#C49A3F] uppercase mb-2">PSICANÁLISE
                     ONLINE</span>
                 <h1 class="text-3xl sm:text-5xl font-serif text-[#2B2D42] mb-6 leading-tight">
                     Você decide por todos, entrega resultado e, por dentro, vive se cobrando. Quem sustenta você?
