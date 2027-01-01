@@ -2123,6 +2123,10 @@
                 display: none !important;
             }
 
+            .hero-att-mobile-container {
+                display: none !important;
+            }
+
             .sm\:flex-row {
                 flex-direction: row;
             }
@@ -2511,11 +2515,19 @@
                 <!-- Local de Atendimento com Bandeiras Alinhadas -->
                 <p
                     class="text-gray-600 text-sm flex items-center justify-center sm:justify-start gap-1.5 flex-wrap mb-8">
-                    <span>📍</span> Atendimento online para todo o <br class="sm:hidden">
-                    <span class="inline-flex items-center gap-1 font-semibold text-[#2B2D42]">
+                    <span class="hero-att-mobile-container">
                         <img src="imagens/bandeira-brasil.svg" alt="Brasil"
-                            style="width: 20px; height: 14px; display: inline-block; vertical-align: middle;"> Brasil
-                    </span> e para brasileiros no exterior.
+                            style="width: 20px; height: 14px; display: inline-block; vertical-align: middle;">
+                        Atendimento online para todo o <strong class="text-[#2B2D42]">Brasil</strong><br>
+                        e para brasileiros no exterior.
+                    </span>
+                    <span class="hidden sm:inline">
+                        <span>📍</span> Atendimento online para todo o <br class="sm:hidden">
+                        <span class="inline-flex items-center gap-1 font-semibold text-[#2B2D42]">
+                            <img src="imagens/bandeira-brasil.svg" alt="Brasil"
+                                style="width: 20px; height: 14px; display: inline-block; vertical-align: middle;"> Brasil
+                        </span> e para brasileiros no exterior.
+                    </span>
                 </p>
 
                 <!-- Botão de Agendamento -->
@@ -2584,8 +2596,7 @@
 
             <!-- Citação -->
             <blockquote class="text-xl sm:text-2xl font-serif text-[#2B2D42] italic max-w-2xl mx-auto">
-                “O sofrimento humano não se resolve com fórmulas prontas. Enquanto a internet te oferece conselhos, eu
-                te ofereço uma escuta atenciosa para a sua história.”
+                “O sofrimento humano não se resolve com fórmulas prontas. Enquanto a internet oferece conselhos prontos, comigo você é escutado com sigilo e atenção, sem pressa, para entender o que se repete e conseguir avançar.”
             </blockquote>
         </div>
     </section>
