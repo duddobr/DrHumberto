@@ -115,10 +115,10 @@
         },
         {
           "@type": "Question",
-          "name": "2) Como faço para agendar a primeira sessão?",
+          "name": "2) Como faço para agendar a primeira conversa?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Você pode clicar em qualquer botão de contato para Chamar no WhatsApp ou Enviar um E-mail. Combinaremos o melhor horário para o seu atendimento."
+            "text": "Clique em qualquer botão de contato e me chame no WhatsApp ou por e-mail. Combinamos o melhor horário para a conversa gratuita de 30 minutos."
           }
         },
         {
@@ -150,7 +150,7 @@
           "name": "6) Qual é o valor do atendimento?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Os valores variam de acordo com o formato escolhido para o acompanhamento. Disponibilizo sessões avulsas, bem como pacotes estruturados com 3, 5 ou 10 sessões. Para conhecer os valores e definir o formato ideal para o seu momento, entre em contato diretamente pelo WhatsApp."
+            "text": "O valor é conversado na primeira conversa, gratuita e sem compromisso. Lá eu explico as opções de pacote, com pagamento antecipado e horário semanal fixo, e você decide sem pressão."
           }
         },
         {
@@ -269,9 +269,9 @@
         }
 
         header .brand-symbol {
-            width: 52px;
-            height: 52px;
-            flex: 0 0 52px;
+            width: 60px;
+            height: 60px;
+            flex: 0 0 60px;
             object-fit: contain;
         }
 
@@ -2250,6 +2250,10 @@
             color: #F7F2E9;
         }
 
+        #contato .btns {
+            gap: 24px;
+        }
+
         #contato .btns > a.pill {
             position: relative;
             overflow: hidden;
@@ -2275,6 +2279,19 @@
 
         #contato .btns > a.pill:hover {
             animation-play-state: paused;
+        }
+
+        #contato .btns > a.pill:nth-child(1),
+        #contato .btns > a.pill:nth-child(3) {
+            background: transparent;
+            border-color: #C65A3E;
+            color: #C65A3E;
+        }
+
+        #contato .btns > a.pill:nth-child(2) {
+            background: #C65A3E;
+            border-color: #C65A3E;
+            color: #F7F2E9;
         }
 
         @keyframes terracotta-pulse {
@@ -2472,8 +2489,8 @@
                     <p>Atendimento sigiloso e seguro, na comodidade do seu espaço, de onde você estiver.</p>
                 </div>
                 <div class="card">
-                    <h3>A primeira sessão</h3>
-                    <p>Um momento para você expor suas necessidades e desejos e entender como a análise funciona.</p>
+                    <h3>A primeira conversa</h3>
+                    <p>Gratuita, 30 minutos, online e com sigilo. É um encontro para você me conhecer e entender como eu trabalho, sem pressão e sem compromisso de continuar. Não é uma sessão de terapia.</p>
                 </div>
                 <div class="card">
                     <h3>Já enviou mensagem?</h3>
@@ -2613,8 +2630,8 @@
                     </summary>
                     <div class="mt-4 pl-6 space-y-3 text-gray-700">
                         <div class="border-l-2 border-[#9A031E] pl-4">
-                            <p class="font-semibold text-sm text-[#2B2D42]">Licenciatura em Pedagogia (em andamento)</p>
-                            <p class="text-xs text-gray-600">Centro Universitário ETEP, Brasil</p>
+                            <p class="font-semibold text-sm text-[#2B2D42]">Licenciatura em Pedagogia</p>
+                            <p class="text-xs text-gray-600">UNIBF, Brasil</p>
                         </div>
                         <div class="border-l-2 border-[#9A031E] pl-4">
                             <p class="font-semibold text-sm text-[#2B2D42]">Licenciatura em Artes Visuais</p>
@@ -2651,12 +2668,12 @@
                 <!-- Pergunta 2 -->
                 <details class="faq-item group">
                     <summary class="faq-summary">
-                        <span>2) Como faço para agendar a primeira sessão?</span>
+                        <span>2) Como faço para agendar a primeira conversa?</span>
                         <span class="faq-icon">▼</span>
                     </summary>
                     <div class="faq-body">
-                        <p>Você pode clicar em qualquer botão de contato para Chamar no WhatsApp ou Enviar um E-mail.
-                            Combinaremos o melhor horário para o seu atendimento.</p>
+                        <p>Clique em qualquer botão de contato e me chame no WhatsApp ou por e-mail. Combinamos o
+                            melhor horário para a conversa gratuita de 30 minutos.</p>
                     </div>
                 </details>
 
@@ -2703,10 +2720,8 @@
                         <span class="faq-icon">▼</span>
                     </summary>
                     <div class="faq-body">
-                        <p>Os valores variam de acordo com o formato escolhido para o acompanhamento. Disponibilizo
-                            sessões avulsas, bem como pacotes estruturados com 3, 5 ou 10 sessões. Para conhecer os
-                            valores e definir o formato ideal para o seu momento, entre em contato diretamente pelo
-                            WhatsApp.</p>
+                        <p>O valor é conversado na primeira conversa, gratuita e sem compromisso. Lá eu explico as opções
+                            de pacote, com pagamento antecipado e horário semanal fixo, e você decide sem pressão.</p>
                     </div>
                 </details>
 
