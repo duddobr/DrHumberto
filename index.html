@@ -269,9 +269,9 @@
         }
 
         header .brand-symbol {
-            width: 88px;
-            height: 88px;
-            flex: 0 0 88px;
+            width: 96px;
+            height: 96px;
+            flex: 0 0 96px;
             object-fit: contain;
         }
 
@@ -279,6 +279,8 @@
             header > div {
                 max-width: 1200px;
                 min-width: 0;
+                padding-top: 12px !important;
+                padding-bottom: 12px !important;
             }
 
             header nav {
@@ -1404,6 +1406,17 @@
             margin: 0 auto
         }
 
+        #sobre .lead > strong {
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        @media (max-width: 767px) {
+            #sobre .lead > strong {
+                font-size: 17.28px;
+            }
+        }
+
         footer {
             padding: 30px 0;
             background: #123F35;
@@ -1415,6 +1428,13 @@
 
         footer a {
             color: var(--ac)
+        }
+
+        .footer-desktop-brand,
+        .footer-desktop-tagline,
+        .footer-desktop-content,
+        .footer-desktop-name {
+            display: none;
         }
 
         .footer-text-mobile {
@@ -1440,6 +1460,60 @@
 
             .footer-desktop-text {
                 display: none;
+            }
+        }
+
+        @media (min-width: 768px) {
+            footer {
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                justify-content: center;
+                gap: 18px;
+                padding: 26px 24px;
+                border-top-color: #C6A15B;
+            }
+
+            .footer-desktop-brand {
+                display: flex;
+                align-items: center;
+                flex: 0 0 auto;
+            }
+
+            .footer-desktop-brand img {
+                width: 144px;
+                height: 144px;
+                object-fit: contain;
+            }
+
+            .footer-desktop-content {
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 8px;
+            }
+
+            .footer-desktop-name {
+                display: block;
+                font-family: Fraunces, Georgia, serif;
+                font-size: 1.35rem;
+            }
+
+            .footer-desktop-tagline {
+                display: block;
+                color: #C6A15B;
+                font-size: .95rem;
+            }
+
+            .footer-desktop-text,
+            .footer-mobile-brand {
+                display: none;
+            }
+
+            footer .footer-copy {
+                margin-top: 0;
+                font-size: .8rem;
+                opacity: .75;
             }
         }
 
@@ -2785,11 +2859,15 @@
         </section>
     </div>
     <footer>
-        <span class="footer-desktop-text"><strong>Dr. Humberto Costa</strong> | Psicanalista |
-            <span class="footer-text-desktop">Enfrente a vida sem viver se cobrando.</span></span>
+        <div class="footer-desktop-brand">
+            <img src="images/simbolo-header.webp" alt="">
+        </div>
+        <div class="footer-desktop-content">
+            <strong class="footer-desktop-name">Dr. Humberto Costa</strong>
+            <div class="footer-desktop-tagline">Psicanálise online, com sigilo, para quem decide e cria.</div>
+            <div class="footer-copy">© 2026 Dr. Humberto Costa. Todos os direitos reservados.</div>
+        </div>
         <span class="footer-mobile-brand"><strong>Dr. Humberto Costa</strong> | Psicanalista Clínico</span>
-        <div style="font-size: 0.8em; margin-top: 8px; opacity: 0.75;">© 2026 Dr. Humberto Costa. Todos os direitos
-            reservados.</div>
     </footer>
     <a class="wa-float"
         href="https://wa.me/5541920048552?text=Ol%C3%A1%2C%20Dr.%20Humberto!%20Gostaria%20de%20saber%20mais%20sobre%20o%20atendimento."
